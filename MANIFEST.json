@@ -1,0 +1,8 @@
+{
+  "files": {
+    "README.md": "b4a35b1239b2bf6b35aab3d8a21c6de24fe55a925f1c1f62f98fa9c07f7f538e",
+    "assets/model_priors.json": "ffd94f47909f61b2a8f710b193bbe1595d0cfdb9ae50d5103b0ffb4e4c29c7eb",
+    "beta_runtime.py": "1c977ee7842a67b5c1870b5e83a0361f1dcd38165d267a4f7faef6424f5d619a",
+    "model.py": "f6ce196602a05412c7fc7541450a8aabc485d5726ed073bfb611506d18506d41"
+  }
+}
